@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Internal development assets — prompts, instructions, uploaded files
+attached_assets/
+
+# Session/cookie files generated at runtime
+cookies.txt
+
+# Backup and scratch files
+server/ai-services-backup.ts
+
+# Build output
+dist/
+
+# Environment — NEVER commit real secrets
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# Replit internal
+server/public/
+.replit
+replit.nix
+.config/
+.cache/
+.upm/
+
+# Vite temp files
+vite.config.ts.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archives
+*.tar.gz
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

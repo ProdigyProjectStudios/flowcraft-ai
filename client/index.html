@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover" />
+    
+    <!-- Immediate dark background to prevent white flash -->
+    <style>
+      html, body {
+        background: #0a0a0a;
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+      }
+    </style>
+    
+    <!-- Performance optimizations -->
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="msapplication-navbutton-color" content="#0a0a0a" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    
+    <!-- DNS prefetch for external resources -->
+    <link rel="dns-prefetch" href="//replit.com" />
+    
+    <!-- Resource hints for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    
+    <!-- Critical CSS preload -->
+    <link rel="modulepreload" href="/src/main.tsx" />
+    
+    <!-- App metadata -->
+    <title>FlowCraft AI - Workflow Automation Platform</title>
+    <meta name="description" content="Enterprise AI workflow automation platform with visual drag-and-drop builder" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- This is a replit script which adds a banner on the top of the page when opened in development mode outside the replit environment -->
+    <script type="text/javascript" src="https://replit.com/public/js/replit-dev-banner.js"></script>
+  </body>
+</html>
