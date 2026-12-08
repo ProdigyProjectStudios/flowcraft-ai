@@ -2,6 +2,10 @@
 
 **A full-stack AI workflow automation platform — visual DAG builder, multi-provider agent orchestration, server-side execution engine, and SaaS billing — built as a cohesive TypeScript codebase from the database schema to the React canvas.**
 
+[Live demo](https://ai-workflow-master.digitalprodigy.dev) · [Architecture and limitations](docs/architecture.md) · [Workflow engine](server/services/workflowEngine.ts) · [AI dispatch](server/ai-services.ts) · [Screenshots](#screenshots) · [Local development](#local-development)
+
+> **Scope of the demonstration:** The primary analytics view uses showcase figures, plan gating is incomplete, and the architecture notes describe an authentication bypass in the demo flow. Review [documented limitations](docs/architecture.md#demo-limitations) before considering deployment or entering real data. Provider access and billing depend on configuration.
+
 ---
 
 ## Overview
